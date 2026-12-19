@@ -1,0 +1,83 @@
+{
+"exam": "chsl",
+"meta": {"ca": 909, "color": "#8b5cf6", "coverage_note": "7 cycles parsed · 2023 recovered via OCR", "cycles": "2017, 2018, 2019, 2020, 2021, 2023, 2024", "gk": 4532, "key": "chsl", "label": "SSC CHSL", "papers": 205, "share": 20.1, "short": "CHSL", "strategy": "Awards + sports = ~47% of CHSL CA. Up to 12% of CA repeats across shifts, so solve all shifts of recent cycles.", "subtitle": "Tier 1 · General Awareness", "tagline": "The most 'fact-tracker' exam — awards and sports dominate."},
+"snapshot": {
+"exam": "chsl",
+"meta": {"key": "chsl", "label": "SSC CHSL", "short": "CHSL", "tagline": "The most 'fact-tracker' exam — awards and sports dominate.", "subtitle": "Tier 1 · General Awareness", "strategy": "Awards + sports = ~47% of CHSL CA. Up to 12% of CA repeats across shifts, so solve all shifts of recent cycles.", "coverage_note": "7 cycles parsed · 2023 recovered via OCR"},
+"all_time_topics": [
+{"pct": 24.3, "topic": "Sports"},
+{"pct": 22.7, "topic": "Awards & Honours"},
+{"pct": 19.0, "topic": "National / Polity / Governance"},
+{"pct": 10.3, "topic": "Appointments & Persons"},
+{"pct": 8.5, "topic": "Economy, Budget & Reports"},
+{"pct": 6.2, "topic": "Schemes, Policies & Programmes"},
+{"pct": 2.4, "topic": "Defence & Space"},
+{"pct": 2.2, "topic": "Books, Days & Themes"},
+{"pct": 1.4, "topic": "Environment & Climate"},
+{"pct": 1.1, "topic": "Science, Tech & Health"},
+{"pct": 0.9, "topic": "Summits, IR & Organisations"},
+{"pct": 0.4, "topic": "Obituaries & Persons"},
+{"pct": 0.3, "topic": "Elections & Polity"},
+{"pct": 0.2, "topic": "Bihar Current Affairs"}
+],
+"recent": {
+"items": [
+{"delta": 9.6, "pct": 34.0, "topic": "Sports"},
+{"delta": -2.3, "pct": 16.7, "topic": "National / Polity / Governance"},
+{"delta": -6.8, "pct": 15.8, "topic": "Awards & Honours"},
+{"delta": 2.2, "pct": 12.6, "topic": "Appointments & Persons"},
+{"delta": 0.4, "pct": 8.8, "topic": "Economy, Budget & Reports"},
+{"delta": 1.7, "pct": 7.9, "topic": "Schemes, Policies & Programmes"},
+{"delta": 0.1, "pct": 0.9, "topic": "Summits, IR & Organisations"},
+{"delta": -1.3, "pct": 0.9, "topic": "Books, Days & Themes"}
+],
+"n": 215,
+"phase": "SSC CHSL | 2023-24"
+},
+"ranking_weights": [
+{"pct": 28.6, "topic": "Sports"},
+{"pct": 18.3, "topic": "Awards & Honours"},
+{"pct": 17.3, "topic": "National / Polity / Governance"},
+{"pct": 11.4, "topic": "Appointments & Persons"},
+{"pct": 8.6, "topic": "Economy, Budget & Reports"},
+{"pct": 7.1, "topic": "Schemes, Policies & Programmes"},
+{"pct": 1.9, "topic": "Defence & Space"},
+{"pct": 1.8, "topic": "Books, Days & Themes"},
+{"pct": 1.2, "topic": "Summits, IR & Organisations"},
+{"pct": 1.0, "topic": "Science, Tech & Health"},
+{"pct": 0.9, "topic": "Environment & Climate"},
+{"pct": 0.8, "topic": "Obituaries & Persons"},
+{"pct": 0.7, "topic": "Elections & Polity"},
+{"pct": 0.4, "topic": "Bihar Current Affairs"}
+],
+"top_entities": [
+{"name": "ICC Cricket World Cup / T20 WC / WTC", "count": 32, "rows": 39, "distinct_years": 6},
+{"name": "Countries in the news (UK, USA, China, Pakistan, neighbours...)", "count": 33, "rows": 34, "distinct_years": 8},
+{"name": "Padma Awards", "count": 34, "rows": 35, "distinct_years": 7},
+{"name": "Olympics (Rio/Tokyo/Paris/Beijing)", "count": 23, "rows": 24, "distinct_years": 9},
+{"name": "Supreme Court / High Court / judiciary", "count": 19, "rows": 21, "distinct_years": 7},
+{"name": "BWF / Badminton Worlds", "count": 17, "rows": 17, "distinct_years": 9},
+{"name": "RBI / repo rate / monetary policy", "count": 17, "rows": 17, "distinct_years": 7},
+{"name": "Khel Ratna / Arjuna / Dronacharya / Dhyan Chand", "count": 15, "rows": 23, "distinct_years": 6},
+{"name": "IPL", "count": 14, "rows": 15, "distinct_years": 6},
+{"name": "Nobel Prize", "count": 14, "rows": 14, "distinct_years": 6}
+],
+"archetypes": [
+{"count": 375, "name": "Other / misc", "pct": 41.3},
+{"count": 136, "name": "Who won / winner of (sports, awards, elections)", "pct": 15.0},
+{"count": 85, "name": "First / largest / highest / longest / oldest superlative", "pct": 9.4},
+{"count": 54, "name": "Who is / was appointed (incl. re-appointed, elected)", "pct": 5.9},
+{"count": 47, "name": "Which of the following is / is NOT a scheme/initiative", "pct": 5.2},
+{"count": 45, "name": "Which state / country / city hosted or will host", "pct": 5.0},
+{"count": 41, "name": "Which of the following (factual, one-liner)", "pct": 4.5},
+{"count": 38, "name": "Which organisation / ministry / body released / launched", "pct": 4.2}
+],
+"lag": {"dated": 798, "label": "0–1 year before exam", "overall_pct_01": 91.0, "pct_01": 91.6, "within_01": 731},
+"weights_note": "Ranking weights blend the exam's latest parsed cycle (55–70%) with its all-time topic mix."
+},
+"global": {"fresh24": 882, "publishers": 162, "reps": 1342},
+"last_run": {"duration_s": 26.56, "error_sources": 0, "error_summary": "", "finished_at": "2026-12-19T03:39:19+00:00", "id": "run_f2a4ed697e2b", "new_items": 34, "ok_sources": 36, "started_at": "2026-12-19T03:38:52+00:00", "status": "ok", "total_fetched": 1285, "total_sources": 36, "trigger": "schedule"},
+"collection": {"last_pipeline_error": null, "run_id": null, "running": false, "started_at": null, "trigger": null},
+"refresh_minutes": 30,
+"exported_at": "2026-12-19T03:47:55+00:00"
+}

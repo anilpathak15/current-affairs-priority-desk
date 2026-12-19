@@ -1,0 +1,81 @@
+{
+"exam": "cgl",
+"meta": {"ca": 502, "color": "#f59e0b", "coverage_note": "8 cycles parsed · 2022 scanned / missing", "cycles": "2016, 2017, 2018, 2019, 2020, 2021, 2023, 2024", "gk": 3431, "key": "cgl", "label": "SSC CGL", "papers": 140, "share": 14.6, "short": "CGL", "strategy": "Sports + awards are ~47% of CGL CA. Budget, Economic Survey and report numbers are unusually important here.", "subtitle": "Tier 1 · General Awareness", "tagline": "Sports, awards and budget numbers decide the CA edge."},
+"snapshot": {
+"exam": "cgl",
+"meta": {"key": "cgl", "label": "SSC CGL", "short": "CGL", "tagline": "Sports, awards and budget numbers decide the CA edge.", "subtitle": "Tier 1 · General Awareness", "strategy": "Sports + awards are ~47% of CGL CA. Budget, Economic Survey and report numbers are unusually important here.", "coverage_note": "8 cycles parsed · 2022 scanned / missing"},
+"all_time_topics": [
+{"pct": 20.7, "topic": "Sports"},
+{"pct": 18.3, "topic": "Awards & Honours"},
+{"pct": 16.9, "topic": "National / Polity / Governance"},
+{"pct": 12.7, "topic": "Appointments & Persons"},
+{"pct": 12.2, "topic": "Economy, Budget & Reports"},
+{"pct": 9.4, "topic": "Schemes, Policies & Programmes"},
+{"pct": 3.8, "topic": "Books, Days & Themes"},
+{"pct": 1.6, "topic": "Summits, IR & Organisations"},
+{"pct": 1.4, "topic": "Obituaries & Persons"},
+{"pct": 1.4, "topic": "Defence & Space"},
+{"pct": 1.0, "topic": "Environment & Climate"},
+{"pct": 0.6, "topic": "Science, Tech & Health"}
+],
+"recent": {
+"items": [
+{"delta": 9.1, "pct": 29.8, "topic": "Sports"},
+{"delta": -0.8, "pct": 17.5, "topic": "Awards & Honours"},
+{"delta": -3.8, "pct": 13.2, "topic": "National / Polity / Governance"},
+{"delta": 0.4, "pct": 13.2, "topic": "Appointments & Persons"},
+{"delta": 1.2, "pct": 10.5, "topic": "Schemes, Policies & Programmes"},
+{"delta": -3.4, "pct": 8.8, "topic": "Economy, Budget & Reports"},
+{"delta": -1.2, "pct": 2.6, "topic": "Books, Days & Themes"},
+{"delta": 0.2, "pct": 1.8, "topic": "Summits, IR & Organisations"}
+],
+"n": 114,
+"phase": "SSC CGL | 2023-24"
+},
+"ranking_weights": [
+{"pct": 24.9, "topic": "Sports"},
+{"pct": 17.4, "topic": "Awards & Honours"},
+{"pct": 14.5, "topic": "National / Polity / Governance"},
+{"pct": 12.7, "topic": "Appointments & Persons"},
+{"pct": 10.1, "topic": "Economy, Budget & Reports"},
+{"pct": 9.9, "topic": "Schemes, Policies & Programmes"},
+{"pct": 3.3, "topic": "Books, Days & Themes"},
+{"pct": 1.9, "topic": "Summits, IR & Organisations"},
+{"pct": 1.4, "topic": "Obituaries & Persons"},
+{"pct": 1.2, "topic": "Environment & Climate"},
+{"pct": 1.0, "topic": "Science, Tech & Health"},
+{"pct": 0.9, "topic": "Defence & Space"},
+{"pct": 0.3, "topic": "Bihar Current Affairs"},
+{"pct": 0.3, "topic": "Elections & Polity"}
+],
+"top_entities": [
+{"name": "Padma Awards", "count": 17, "rows": 17, "distinct_years": 7},
+{"name": "Union Budget", "count": 15, "rows": 16, "distinct_years": 5},
+{"name": "Olympics (Rio/Tokyo/Paris/Beijing)", "count": 12, "rows": 12, "distinct_years": 9},
+{"name": "Countries in the news (UK, USA, China, Pakistan, neighbours...)", "count": 11, "rows": 12, "distinct_years": 8},
+{"name": "Economic Survey", "count": 10, "rows": 10, "distinct_years": 5},
+{"name": "BWF / Badminton Worlds", "count": 7, "rows": 8, "distinct_years": 9},
+{"name": "ICC Cricket World Cup / T20 WC / WTC", "count": 7, "rows": 7, "distinct_years": 6},
+{"name": "Khelo India", "count": 5, "rows": 5, "distinct_years": 6},
+{"name": "NITI Aayog", "count": 5, "rows": 6, "distinct_years": 3},
+{"name": "Supreme Court / High Court / judiciary", "count": 4, "rows": 4, "distinct_years": 7}
+],
+"archetypes": [
+{"count": 218, "name": "Other / misc", "pct": 43.4},
+{"count": 55, "name": "First / largest / highest / longest / oldest superlative", "pct": 11.0},
+{"count": 41, "name": "Who won / winner of (sports, awards, elections)", "pct": 8.2},
+{"count": 36, "name": "Who is / was appointed (incl. re-appointed, elected)", "pct": 7.2},
+{"count": 28, "name": "Which of the following is / is NOT a scheme/initiative", "pct": 5.6},
+{"count": 25, "name": "Which state / country / city hosted or will host", "pct": 5.0},
+{"count": 23, "name": "Which organisation / ministry / body released / launched", "pct": 4.6},
+{"count": 22, "name": "Which of the following (factual, one-liner)", "pct": 4.4}
+],
+"lag": {"dated": 423, "label": "0–1 year before exam", "overall_pct_01": 91.0, "pct_01": 84.6, "within_01": 358},
+"weights_note": "Ranking weights blend the exam's latest parsed cycle (55–70%) with its all-time topic mix."
+},
+"global": {"fresh24": 882, "publishers": 162, "reps": 1342},
+"last_run": {"duration_s": 26.56, "error_sources": 0, "error_summary": "", "finished_at": "2026-12-19T03:39:19+00:00", "id": "run_f2a4ed697e2b", "new_items": 34, "ok_sources": 36, "started_at": "2026-12-19T03:38:52+00:00", "status": "ok", "total_fetched": 1285, "total_sources": 36, "trigger": "schedule"},
+"collection": {"last_pipeline_error": null, "run_id": null, "running": false, "started_at": null, "trigger": null},
+"refresh_minutes": 30,
+"exported_at": "2026-12-19T03:47:55+00:00"
+}
