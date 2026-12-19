@@ -1,0 +1,123 @@
+{
+"exam": "bssc",
+"meta": {
+"ca": 11,
+"color": "#fb7185",
+"coverage_note": "Tiny parsed sample (3 papers, 11 CA Qs) — profile blended with SSC/BPSC priors",
+"cycles": "Inter Level 2017, CGL 2022",
+"gk": 302,
+"key": "bssc",
+"label": "BSSC",
+"papers": 3,
+"phase": "BSSC | 2022",
+"share": 3.6,
+"short": "BSSC",
+"strategy": "Use SSC national material + BPSC's Bihar layer together. The BSSC sample is too small to trust percentages alone, so the ranker uses a prior-blended profile.",
+"subtitle": "Inter Level + CGL",
+"tagline": "SSC-style CA plus Bihar-specific facts."
+},
+"snapshot": {
+"exam": "bssc",
+"meta": {
+"key": "bssc",
+"label": "BSSC",
+"short": "BSSC",
+"tagline": "SSC-style CA plus Bihar-specific facts.",
+"subtitle": "Inter Level + CGL",
+"strategy": "Use SSC national material + BPSC's Bihar layer together. The BSSC sample is too small to trust percentages alone, so the ranker uses a prior-blended profile.",
+"coverage_note": "Tiny parsed sample (3 papers, 11 CA Qs) — profile blended with SSC/BPSC priors"
+},
+"all_time_topics": [
+{"pct": 27.3, "topic": "Awards & Honours"},
+{"pct": 18.2, "topic": "National / Polity / Governance"},
+{"pct": 18.2, "topic": "Sports"},
+{"pct": 9.1, "topic": "Bihar Current Affairs"},
+{"pct": 9.1, "topic": "Environment & Climate"},
+{"pct": 9.1, "topic": "Science, Tech & Health"},
+{"pct": 9.1, "topic": "Economy, Budget & Reports"}
+],
+"recent": {
+"items": [
+{"delta": 6.1, "pct": 33.3, "topic": "Awards & Honours"},
+{"delta": 4.0, "pct": 22.2, "topic": "Sports"},
+{"delta": 2.0, "pct": 11.1, "topic": "Bihar Current Affairs"},
+{"delta": 2.0, "pct": 11.1, "topic": "Environment & Climate"},
+{"delta": 2.0, "pct": 11.1, "topic": "Science, Tech & Health"},
+{"delta": 2.0, "pct": 11.1, "topic": "Economy, Budget & Reports"}
+],
+"n": 9,
+"phase": "BSSC | 2022"
+},
+"ranking_weights": [
+{"pct": 22.2, "topic": "Sports"},
+{"pct": 17.3, "topic": "Awards & Honours"},
+{"pct": 16.4, "topic": "National / Polity / Governance"},
+{"pct": 9.2, "topic": "Economy, Budget & Reports"},
+{"pct": 8.9, "topic": "Appointments & Persons"},
+{"pct": 5.3, "topic": "Science, Tech & Health"},
+{"pct": 5.1, "topic": "Schemes, Policies & Programmes"},
+{"pct": 4.2, "topic": "Bihar Current Affairs"},
+{"pct": 3.6, "topic": "Defence & Space"},
+{"pct": 3.3, "topic": "Environment & Climate"},
+{"pct": 1.6, "topic": "Books, Days & Themes"},
+{"pct": 1.1, "topic": "Summits, IR & Organisations"},
+{"pct": 0.9, "topic": "Elections & Polity"},
+{"pct": 0.8, "topic": "Obituaries & Persons"}
+],
+"top_entities": [
+{"name": "Countries in the news (UK, USA, China, Pakistan, neighbours...)", "count": 11, "rows": 13, "distinct_years": 8},
+{"name": "ICC Cricket World Cup / T20 WC / WTC", "count": 10, "rows": 16, "distinct_years": 6},
+{"name": "Padma Awards", "count": 10, "rows": 11, "distinct_years": 7},
+{"name": "Olympics (Rio/Tokyo/Paris/Beijing)", "count": 8, "rows": 8, "distinct_years": 9},
+{"name": "Supreme Court / High Court / judiciary", "count": 6, "rows": 9, "distinct_years": 7},
+{"name": "Nobel Prize", "count": 5, "rows": 14, "distinct_years": 6},
+{"name": "BWF / Badminton Worlds", "count": 5, "rows": 5, "distinct_years": 9},
+{"name": "RBI / repo rate / monetary policy", "count": 6, "rows": 6, "distinct_years": 7},
+{"name": "Khel Ratna / Arjuna / Dronacharya / Dhyan Chand", "count": 4, "rows": 7, "distinct_years": 6},
+{"name": "Khelo India", "count": 4, "rows": 4, "distinct_years": 6}
+],
+"archetypes": [
+{"count": 6, "name": "Other / misc", "pct": 54.5},
+{"count": 2, "name": "First / largest / highest / longest / oldest superlative", "pct": 18.2},
+{"count": 1, "name": "Who won / winner of (sports, awards, elections)", "pct": 9.1},
+{"count": 1, "name": "Who wrote / authored / released the book", "pct": 9.1},
+{"count": 1, "name": "Which of the following (factual, one-liner)", "pct": 9.1}
+],
+"lag": {
+"dated": 7,
+"label": "0–1 year before exam",
+"overall_pct_01": 91.0,
+"pct_01": 100.0,
+"within_01": 7
+},
+"weights_note": "BSSC profile blends CHSL recent (45%), BPSC recent (25%) and the BSSC sample (30%) because only 11 BSSC CA questions were parsed."
+},
+"global": {
+"fresh24": 882,
+"publishers": 162,
+"reps": 1342
+},
+"last_run": {
+"duration_s": 26.56,
+"error_sources": 0,
+"error_summary": "",
+"finished_at": "2026-12-19T03:39:19+00:00",
+"id": "run_f2a4ed697e2b",
+"new_items": 34,
+"ok_sources": 36,
+"started_at": "2026-12-19T03:38:52+00:00",
+"status": "ok",
+"total_fetched": 1285,
+"total_sources": 36,
+"trigger": "schedule"
+},
+"collection": {
+"last_pipeline_error": null,
+"run_id": null,
+"running": false,
+"started_at": null,
+"trigger": null
+},
+"refresh_minutes": 30,
+"exported_at": "2026-12-19T03:47:55+00:00"
+}
