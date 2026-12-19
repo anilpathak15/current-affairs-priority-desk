@@ -1,0 +1,101 @@
+{
+"collection": {
+"last_pipeline_error": null,
+"run_id": null,
+"running": false,
+"started_at": null,
+"trigger": null
+},
+"exam_order": [
+"cgl",
+"chsl",
+"bpsc",
+"bssc"
+],
+"exams": [
+{
+"ca": 502,
+"color": "#f59e0b",
+"coverage_note": "8 cycles parsed · 2022 scanned / missing",
+"cycles": "2016, 2017, 2018, 2019, 2020, 2021, 2023, 2024",
+"gk": 3431,
+"group": "SSC CGL",
+"key": "cgl",
+"label": "SSC CGL",
+"papers": 140,
+"phase": "SSC CGL | 2023-24",
+"share": 14.6,
+"short": "CGL",
+"strategy": "Sports + awards are ~47% of CGL CA. Budget, Economic Survey and report numbers are unusually important here.",
+"subtitle": "Tier 1 · General Awareness",
+"tagline": "Sports, awards and budget numbers decide the CA edge."
+},
+{
+"ca": 909,
+"color": "#8b5cf6",
+"coverage_note": "7 cycles parsed · 2023 recovered via OCR",
+"cycles": "2017, 2018, 2019, 2020, 2021, 2023, 2024",
+"gk": 4532,
+"group": "SSC CHSL",
+"key": "chsl",
+"label": "SSC CHSL",
+"papers": 205,
+"phase": "SSC CHSL | 2023-24",
+"share": 20.1,
+"short": "CHSL",
+"strategy": "Awards + sports = ~47% of CHSL CA. Up to 12% of CA repeats across shifts, so solve all shifts of recent cycles.",
+"subtitle": "Tier 1 · General Awareness",
+"tagline": "The most 'fact-tracker' exam — awards and sports dominate."
+},
+{
+"ca": 730,
+"color": "#10b981",
+"coverage_note": "TRE = 15 sittings; row counts include subject variants",
+"cycles": "CCE 60–62 (2017), CCE 69th (2023), TRE 2023–24",
+"gk": 12871,
+"group": "BPSC",
+"key": "bpsc",
+"label": "BPSC",
+"papers": 152,
+"phase": "BPSC | TRE (2023-24)",
+"share": 5.7,
+"short": "BPSC",
+"strategy": "Defence/space and science-tech are 2–3× more common than in SSC. 'Which ministry/organisation' and host/venue formats are heavy. Add 6 distinct Bihar CA facts + Bihar static GK.",
+"subtitle": "CCE Prelims + TRE",
+"tagline": "Polity, defence/space and a distinct Bihar layer."
+},
+{
+"ca": 11,
+"color": "#fb7185",
+"coverage_note": "Tiny parsed sample (3 papers, 11 CA Qs) — profile blended with SSC/BPSC priors",
+"cycles": "Inter Level 2017, CGL 2022",
+"gk": 302,
+"group": "BSSC",
+"key": "bssc",
+"label": "BSSC",
+"papers": 3,
+"phase": "BSSC | 2022",
+"share": 3.6,
+"short": "BSSC",
+"strategy": "Use SSC national material + BPSC's Bihar layer together. The BSSC sample is too small to trust percentages alone, so the ranker uses a prior-blended profile.",
+"subtitle": "Inter Level + CGL",
+"tagline": "SSC-style CA plus Bihar-specific facts."
+}
+],
+"generated_at": "2026-12-19T03:47:54+00:00",
+"last_run": {
+"duration_s": 26.56,
+"error_sources": 0,
+"error_summary": "",
+"finished_at": "2026-12-19T03:39:19+00:00",
+"id": "run_f2a4ed697e2b",
+"new_items": 34,
+"ok_sources": 36,
+"started_at": "2026-12-19T03:38:52+00:00",
+"status": "ok",
+"total_fetched": 1285,
+"total_sources": 36,
+"trigger": "schedule"
+},
+"refresh_minutes": 30
+}
